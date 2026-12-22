@@ -10,7 +10,7 @@ A multi-language offline batch test runner for `CodinGame` (or other) solo I/O p
 
 by Bálint Tóth ([TBali](https://www.codingame.com/profile/08e6e13d9f7cad047d86ec4d10c777500155033))
 
-_The repository also contains __7800+__ test cases for __980+__ `CodinGame` puzzles and __900+__ puzzle statements._
+_The repository also contains __8100+__ test cases for __100+__ `CodinGame` puzzles and __980+__ puzzle statements._
 
 ## Intro
 

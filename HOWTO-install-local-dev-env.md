@@ -5,11 +5,11 @@ No IDE is needed, only the compilers/interpreters, to be invoked via CLI.
 
 Instructions for [Windows](#windows) or [Linux](#linux)
 
-Last updated: _2026.09.28_
+Last updated: _2026.12.22_
 
 ## Windows
 
-Version numbers are current as of _2026.09.28_.
+Version numbers are current as of _2026.12.22_.
 
 The following methods are valid for __Windows 11__.
 The recommended method is to use
@@ -55,7 +55,7 @@ pacman -Sy msys2-keyring; pacman -Suy
 #### Using Clang
 
 * Homepage: <https://clang.llvm.org/>
-* Version: `clang version 23.1.2`
+* Version: `clang version 23.1.7`
 * Default path: `C:\Program Files\LLVM\bin\clang.exe`
 
 ```pwsh
@@ -69,7 +69,7 @@ winget update LLVM.LLVM
 
 * Homepage: <https://dotnet.microsoft.com/en-us/>
 * Install as part of __.NET__
-* Version: `dotnet 10.0.401` (LTS)
+* Version: `dotnet 10.0.405` (LTS)
 * Default path: `C:\Program Files\dotnet\dotnet.exe`
 
 ```pwsh
@@ -100,7 +100,7 @@ g++ --version
 * Homepage: <https://clojure.org/>
 * Use with __Babashka__: <https://babashka.org/>
 * Download `bb.exe` binary from [GitHub](https://github.com/babashka/babashka/releases), add to path
-* Version: `babashka v1.13.224`
+* Version: `babashka v1.13.232`
 * Recommended path: `c:\tools\cli\bb.exe`
 * Update manually
 
@@ -108,16 +108,16 @@ g++ --version
 mkdir c:\tools\cli
 cd c:\tools\cli
 # update version number below
-curl -OL https://github.com/babashka/babashka/releases/download/v1.13.224/babashka-1.13.224-windows-amd64.zip
-unzip babashka-1.13.224-windows-amd64.zip
-del babashka-1.13.224-windows-amd64.zip
+curl -OL https://github.com/babashka/babashka/releases/download/v1.13.232/babashka-1.13.232-windows-amd64.zip
+unzip babashka-1.13.232-windows-amd64.zip
+del babashka-1.13.232-windows-amd64.zip
 bb --version
 ```
 
 ### D
 
 * Homepage: <https://dlang.org/>
-* Version: `DMD64 D Compiler v2.113.0`
+* Version: `DMD64 D Compiler v2.114.0`
 * Default path: `C:\D\dmd2\windows\bin64\dmd.exe`
 
 ```pwsh
@@ -144,8 +144,8 @@ winget update Google.DartSDK
 
 * Install as part of __.NET__
 * See section __C\#__.
-* Version: `dotnet 10.0.401` (LTS)
-* Version: `Microsoft (R) F# Interactive version 15.2.401.0 for F# 10.0`
+* Version: `dotnet 10.0.405` (LTS)
+* Version: `Microsoft (R) F# Interactive version 15.2.405.0 for F# 10.0`
 
 ```pwsh
 dotnet --version
@@ -155,7 +155,7 @@ dotnet fsi --version
 ### Go
 
 * Homepage: <https://go.dev/>
-* Version: `go version go1.27.0 windows/amd64`
+* Version: `go version go1.27.5 windows/amd64`
 * Default path: `C:\Program Files\Go\bin\go.exe`
 
 ```pwsh
@@ -168,7 +168,7 @@ winget update GoLang.Go
 ### Groovy
 
 * Homepage: <https://groovy-lang.org/>
-* Version: `Groovy Version: 5.0.4 JVM: 25.0.4.1 Vendor: Eclipse Adoptium OS: Windows 11`
+* Version: `Groovy Version: 5.1.4 JVM: 25.0.5.1 Vendor: Eclipse Adoptium OS: Windows 11`
 * Default path: `C:\Program Files (x86)\Groovy\bin\groovy.bat`
 * Requires Java JDK installed.
 
@@ -198,15 +198,15 @@ ghcup tui
 
 * Homepage: <https://openjdk.org/>, <https://www.java.com/>
 * Recommended distribution: [Eclipse Adoptium](https://adoptium.net/)
-* Version: `OpenJDK Runtime Environment Temurin-25.0.4+7 (build 25.0.4+7-LTS)`
-* Default path: `C:\Program Files\Eclipse Adoptium\jdk-25.0.4+7-hotspot\bin\java.exe`
+* Version: `OpenJDK Runtime Environment Temurin-25.0.5.1+2 (build 25.0.5.1+2-LTS)`
+* Default path: `C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin\java.exe`
 * Set environment variable: `JAVA_HOME`
 
 ```pwsh
 winget search groovy
 winget install EclipseAdoptium.Temurin.25.JDK
 java --version
-sudo setx JAVA_HOME "C:\Program Files\Eclipse Adoptium\jdk-25.0.4.1+1-hotspot\" /m
+sudo setx JAVA_HOME "C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot\bin\" /m
 echo $Env:JAVA_HOME
 winget update EclipseAdoptium.Temurin.25.JDK
 ```
@@ -215,7 +215,7 @@ winget update EclipseAdoptium.Temurin.25.JDK
 
 * Homepage: <https://javascript.info/>
 * Recommended runtime: [Node.js](https://nodejs.org/)
-* Version: `v24.19.0` (LTS)
+* Version: `v26.15.1` (LTS)
 * Default path: `C:\Program Files\nodejs\node.exe`
 
 ```pwsh
@@ -230,7 +230,7 @@ winget update OpenJS.NodeJS.LTS
 
 * Homepage: <https://kotlinlang.org/>
 * Download compiler from [GitHub](https://github.com/JetBrains/kotlin/releases/latest/)
-* Version: `kotlinc-jvm 2.4.10 (JRE 25.0.4+7-LTS)`
+* Version: `kotlinc-jvm 2.5.0 (JRE 25.0.5.1+2-LTS)`
 * Recommended path: `C:\tools\kotlinc\bin\kotlinc.bat`
 * Requires Java JDK installed.
 * Update manually
@@ -238,9 +238,9 @@ winget update OpenJS.NodeJS.LTS
 ```pwsh
 mkdir c:\tools\kotlinc
 cd c:\tools\kotlinc
-curl -OL https://github.com/JetBrains/kotlin/releases/download/v2.4.10/kotlin-compiler-2.4.10.zip
-unzip kotlin-compiler-2.4.10.zip
-del kotlin-compiler-2.4.10.zip
+curl -OL https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip
+unzip kotlin-compiler-2.5.0.zip
+del kotlin-compiler-2.5.0.zip
 kotlinc -version
 ```
 
@@ -307,32 +307,31 @@ winget update StrawberryPerl.StrawberryPerl
 * Homepage: <https://windows.php.net/download/>
 * Use `VS17 x64 Thread Safe` if using with Apache, `NTS` is also ok for CLI.
 * Install with `winget`
-* Also available: install as part of XAMPP _(outdated)_: `winget search ApacheFriends.Xampp.8.2`
 * Install extensions with [PIE](https://github.com/php/pie) or install [XDebug](https://xdebug.org/) manually
 * Keep separate configs for "JIT enabled" and "XDebug enabled" runs.
-* Version: `PHP 8.5.11 (cli) (built: Sep 22 2026 13:50:46) (ZTS Visual C++ 2022 x64)`
+* Version: `HP 8.6.1 (cli) (built: Dec 15 2026 21:31:05) (ZTS Visual C++ 2026 x64)`
 * Default path (if using XAMPP): `c:\xampp\php\php.exe`
 
 ```pwsh
 winget search PHP.PHP
-winget install PHP.PHP.8.5
+winget install PHP.PHP.8.6
 php --version
 php --modules
-winget update PHP.PHP.8.5
+winget update PHP.PHP.8.6
 ```
 
 ### Python
 
 * Homepage: <https://www.python.org/>
-* Version: `Python 3.14.7`
-* Default path: `C:\Users\${Env:Username}\AppData\Local\Programs\Python\Python313\python.exe`
+* Version: `Python 3.15.3`
+* Default path: `C:\Users\${Env:Username}\AppData\Local\Programs\Python\Python315\python.exe`
 
 ```pwsh
 winget search Python.Python
-winget install Python.Python.3.14  
+winget install Python.Python.3.15
 python --version
 pip --version
-winget update Python.Python.3.14
+winget update Python.Python.3.15
 python -m pip install --upgrade pip
 # add some basic packages 
 pip install numpy --upgrade
@@ -361,7 +360,7 @@ winget update RubyInstallerTeam.RubyWithDevKit.3.4
 * Homepage: <https://www.rust-lang.org/>
 * Install with the `rustup-init (64-bit)`, update with `rustup`
 * Also available: Installing with `winget`: `winget search Rustlang.Rust`
-* Version: `rustc 1.98.1 (48a229cea 2026-09-01)`
+* Version: `rustc 1.100.1 (20ddd0171 2026-11-25)`
 * Toolchain: `stable-x86_64-pc-windows-msvc`
 * Recommended path (after moving to a DevDrive): `D:\packages\cargo\bin\rustc.exe`
 * Requires: [Microsoft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
@@ -383,7 +382,7 @@ rustup update stable
 * Install with [Coursier](https://get-coursier.io/)
 * Use with [Scala-CLI](https://scala-cli.virtuslab.org/)
 * Version: `Scala version (default): 3.9.0`
-* Version: `Scala CLI version: 1.17.0`
+* Version: `Scala CLI version: 1.17.1`
 * Default path: `C:\Users\{$Env:Username}\AppData\Local\Coursier\data\bin\scala-cli.bat`
 * Update manually
 
@@ -405,7 +404,7 @@ cs update scala-cli
 
 * Homepage: <https://www.typescriptlang.org/>
 * See section __Javascript__.
-* Version: `tsc v7.0.2`
+* Version: `tsc v7.1.2`
 
 ```pwsh
 npm install -g typescript
@@ -502,7 +501,7 @@ g++ --version
 
 ### Clojure
 
-* Version: `babashka v1.13.224`
+* Version: `babashka v1.13.232`
 
 ```sh
 curl -sLO https://raw.githubusercontent.com/babashka/babashka/master/install

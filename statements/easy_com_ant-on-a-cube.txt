@@ -1,0 +1,52 @@
+Ant on a cube
+
+easy_com_ant-on-a-cube
+https://www.codingame.com/training/easy/ant-on-a-cube
+https://www.codingame.com/contribute/view/15719447898a8b794f809022fb88be55c75ff3
+
+A contribution by thomas.schuerger
+Approved by RunninglVlan,JustRael,Lysk
+
+Goal
+You are an ant on a solid regular cube with a side length of 1. You can walk freely on the cube's surface.
+
+You are given a tour of n corner numbers to visit. You start at the first corner of the tour and visit all remaining corners of the tour in the given sequence. For each leg of the tour you take the shortest path between those two corners across the outside surface of the cube.
+
+The tour stops at the last tour corner. A tour may or may not start and end at the same corner. A tour can also visit the same corners multiple times.
+
+The cube's corners are numbered as depicted here:
+
+   8----------7
+  /|         /|
+ / |        / |
+4----------3  |
+|  |       |  |
+|  5-------|--6
+| /        | /
+|/         |/
+1----------2
+
+Find and output the total length of the tour. Round this length to 3 decimal places.
+
+Input
+Line 1: The tour string containing the n corner numbers to visit (each between 1 and 8)
+
+Output
+Line 1: The length of the shortest possible path for the tour, rounded to 3 decimal places
+
+Constraints
+2 ≤ n ≤ 200
+
+Example
+
+Input
+12
+
+Output
+1.000
+
+Tags
+Geometry
+
+Difficulty
+Easy

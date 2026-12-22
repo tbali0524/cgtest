@@ -249,6 +249,7 @@ return [
                 'easy_com_anagram-to-break-the-code',
                 'easy_com_annihilation',
                 'easy_com_another-road-construction-site---1',
+                'easy_com_ant-on-a-cube',
                 'easy_com_are-the-clumps-normal',
                 'easy_com_artificial-emotional-intelligence',
                 'easy_com_ascii-abacus',
@@ -295,6 +296,7 @@ return [
                 'easy_com_cosmic-love',
                 'easy_com_count-as-i-count',
                 'easy_com_count-your-coins',
+                'easy_com_counting-knister-scores',
                 'easy_com_couples-picture-frame',
                 'easy_com_crack-the-trio-code',
                 'easy_com_crazy-list',
@@ -318,6 +320,7 @@ return [
                 'easy_com_distributing-candy',
                 'easy_com_dolbears-law',
                 'easy_com_dungeons-and-maps',
+                'easy_com_egyptian-fractions',
                 'easy_com_embedded-chessboards',
                 'easy_com_encryptiondecryption-of-enigma-machine',
                 'easy_com_encryptiondecryption-software',   // removed puzzle
@@ -1254,4 +1257,4 @@ return [
         ],
     ],
 ];
-// Note: last puzzle added on 26.11.06: 'easy_com_image-recovery-department',
+// Note: last puzzle added on 26.12.19: 'easy_com_ant-on-a-cube',

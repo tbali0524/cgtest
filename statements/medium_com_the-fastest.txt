@@ -1,0 +1,45 @@
+The Fastest
+
+medium_com_the-fastest
+https://www.codingame.com/training/medium/the-fastest
+https://www.codingame.com/contribute/view/37071677a9e330c2647bb46cab254b68d60
+
+A contribution by [CG]jupoulton
+
+The program:
+Your program must judge results of marathon runners and choose the best one.
+
+The result of each runner is represented as HH:MM:SS, where HH is hours, MM is minutes and SS is seconds.
+
+You are given N results and the smallest time is the best.
+
+INPUT:
+Line 1: a integer number N.
+Next N lines: 8 characters, a time result.
+
+OUTPUT:
+The best result.
+
+CONSTRAINTS:
+0 < N ≤ 10
+0 ≤ hours < 24
+0 ≤ minutes < 60
+0 ≤ seconds < 60
+
+EXAMPLE:
+
+Input
+4
+10:15:46
+03:59:08
+04:00:08
+03:59:09
+
+Output
+03:59:08
+
+Tags
+-
+
+Difficulty
+Medium
